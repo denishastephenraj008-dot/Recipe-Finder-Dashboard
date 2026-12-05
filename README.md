@@ -1,6 +1,4 @@
 # Recipe-Finder-Dashboard
-# 🍽️ Recipe Finder Dashboard
-
 A modern and responsive Recipe Finder Dashboard built using **HTML, CSS, and JavaScript**. This website helps users discover delicious recipes, search for dishes by name or ingredient, explore food categories, view cooking instructions, and save their favorite recipes.
 
 ## ✨ Features
