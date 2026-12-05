@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🍽️ RecipeFinder</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#categories">Categories</a>
+        <a href="#favorites">Favorites</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">DISCOVER • COOK • ENJOY</p>
+        <h1>Find Your Next<br>Favorite Recipe!</h1>
+        <p>Explore delicious recipes and make every meal special.</p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search recipes or ingredients...">
+            <button onclick="searchRecipes()">Search</button>
+        </div>
+    </div>
+</section>
+
+<section class="categories" id="categories">
+    <h2>Explore Categories</h2>
+    <div class="category-list">
+        <button class="category active" onclick="filterCategory('All', this)">All</button>
+        <button class="category" onclick="filterCategory('Breakfast', this)">Breakfast</button>
+        <button class="category" onclick="filterCategory('Lunch', this)">Lunch</button>
+        <button class="category" onclick="filterCategory('Dinner', this)">Dinner</button>
+        <button class="category" onclick="filterCategory('Dessert', this)">Dessert</button>
+    </div>
+</section>
+
+<section class="recipes" id="recipes">
+    <div class="section-heading">
+        <div>
+            <p class="tagline">TASTY INSPIRATION</p>
+            <h2>Popular Recipes</h2>
+        </div>
+        <span id="recipeCount"></span>
+    </div>
+
+    <div class="recipe-grid" id="recipeGrid"></div>
+    <p id="emptyMessage" class="empty-message" hidden>
+        No recipes found. Try another search!
+    </p>
+</section>
+
+<section class="favorites" id="favorites">
+    <h2>❤️ Your Favorite Recipes</h2>
+    <p>Save your favorite dishes and find them here.</p>
+    <div class="recipe-grid" id="favoriteGrid"></div>
+</section>
+
+<div class="modal" id="recipeModal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeModal()">×</button>
+        <img id="modalImage" src="" alt="Recipe">
+        <h2 id="modalTitle"></h2>
+        <p id="modalTime"></p>
+        <h3>Ingredients</h3>
+        <ul id="modalIngredients"></ul>
+        <h3>Instructions</h3>
+        <p id="modalInstructions"></p>
+    </div>
+</div>
+
+<footer>
+    <h2>🍽️ RecipeFinder</h2>
+    <p>Made with ❤️ for food lovers.</p>
+    <p>© 2026 Recipe Finder Dashboard</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
